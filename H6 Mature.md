@@ -73,6 +73,30 @@ Mikko: "You're right, I missed that. The remote and admin side is solid, but the
 
 Decision: Laura will get contract end dates from the agencies to IT on the same day. Antti will request a budget from management to replace the dock scanners. Mikko will update the spreadsheet and plan a re-assessment once those two actions are done.
 
+<img width="992" height="555" alt="image" src="https://github.com/user-attachments/assets/3b2b2dc2-d6f5-48e2-a3e6-98919e123efc" />
+
+## b) Kybermittari useful or useless
+
+How Kybermittari can be really useless
+
+Solo checkbox exercise: As Tero Karvinen points out, "Spreadsheets don't think". If one IT manager sits alone in a room and clicks through all 300+ questions just to get a green chart for the board, the tool becomes pure "security theater". They won't know how HR, procurement, or warehouse staff actually work in reality.
+
+Overly broad scope: Trying to assess a massive, multi-department corporation in a single spreadsheet makes the answers meaningless because one department might be at Level 3 while another is at Level 0.
+
+Shelfware: Doing the assessment once, looking at the bar chart, and never actually creating a budgeted development plan or re-assessing a year later wastes everyone's time.
+
+Excel fatigue: It is a giant, complex Excel sheet with hundreds of rows. Without a good facilitator keeping people focused on the scope, participants easily get bogged down debating semantics.
+
+How Kybermittari can be really usefull
+
+•	Breaking silos across the company: When used properly in workshops with HR, management, procurement, and IT together, it forces people who rarely talk to understand how their daily work affects security (e.g., HR realizing a slow termination email creates a cyber risk).
+
+•	Exposing "giant fence, open door" gaps: Because the scoring model uses the lowest objective score to rate a domain, you can't hide a massive foundational flaw (like unrevoked temp accounts) behind expensive firewalls or fancy monitoring tools.
+
+•	Justifying budget to management: Management doesn't always understand technical jargon, but showing them the R1 Management Report or comparing current scores against Finnish industry benchmarks gives CISOs concrete proof of where money is needed.
+
+•	Free and standardized: Because Traficom provides it for free and maps it to international frameworks (NIST CSF and C2M2), even small companies without massive consulting budgets get a structured, credible roadmap.
+
 
 
 
