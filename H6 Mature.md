@@ -31,7 +31,10 @@ It displays a bar chart of all 11 domains (scored 0–3) alongside a breakdown o
 ## Traficom: Kybermittari spreadsheet (Overview):
 
 •	It is an offline Excel tool available in Finnish, Swedish, and English (you pick the language on the main KYBERMITTARI tab).
+
 •	Each of the 11 domains has its own tab where you rate practices from 1 to 4 using dropdown menus, leave comments, and flag things for improvement.
+
 •	It also includes an investment tab to track past and planned security spending, plus seven automated report tabs (R1–R7) that build charts and action lists based on your answers.
+
 
 
