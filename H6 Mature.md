@@ -75,6 +75,8 @@ Decision: Laura will get contract end dates from the agencies to IT on the same 
 
 <img width="992" height="555" alt="image" src="https://github.com/user-attachments/assets/3b2b2dc2-d6f5-48e2-a3e6-98919e123efc" />
 
+https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fterokarvinen.com%2Fkybermittari%2Ffiles%2FKybermittarin%2520arviointity%25C3%25B6kalu_v2.1_20230829.xlsx&wdOrigin=BROWSELINK
+
 ## b) Kybermittari useful or useless
 
 How Kybermittari can be really useless
@@ -115,6 +117,12 @@ How Kybermittari can be really usefull
 
 •	Downsides compared to Kybermittari: Katakri is an auditing checklist, not a continuous capability maturity model. It tells you the strict minimum security controls required to pass an authority inspection, whereas Kybermittari is designed to help regular businesses and critical infrastructure organizations gradually improve their operational maturity at their own pace without the pressure of a pass/fail government audit.
 
+
+## Ref:
+
+https://terokarvinen.com/kybermittari/files/Kybermittari_Cybermeter_User_Guide_V1.pdf
+
+https://terokarvinen.com/kybermittari/
 
 
 
