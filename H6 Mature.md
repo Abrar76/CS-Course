@@ -23,3 +23,15 @@ Structure: The framework is split into 11 domains (like Risk, Access, Asset), wh
 
 Scoring logic (Weakest Link & Cumulative): Each practice is rated 1–4, where 3 ("Mostly implemented") and 4 ("Completely implemented") count as passed. To reach Level 1 on an objective, you need 100% of Level 1 practices. For Levels 2 and 3, you need 100% of the previous levels plus >50% of that level's practices. Finally, a domain's overall score is equal to its lowest-scoring objective—meaning one weak spot pulls the whole domain down.
 
+## Maturity report:
+
+This is the detailed technical report (the R2 tab in the v2.1 spreadsheet) meant for cybersecurity specialists, risk managers, and IT leads to guide actual development work.
+It displays a bar chart of all 11 domains (scored 0–3) alongside a breakdown of the exact maturity level for every single objective inside those domains, making it easy to spot which specific objective is dragging a domain's score down.
+
+## Traficom: Kybermittari spreadsheet (Overview):
+
+•	It is an offline Excel tool available in Finnish, Swedish, and English (you pick the language on the main KYBERMITTARI tab).
+•	Each of the 11 domains has its own tab where you rate practices from 1 to 4 using dropdown menus, leave comments, and flag things for improvement.
+•	It also includes an investment tab to track past and planned security spending, plus seven automated report tabs (R1–R7) that build charts and action lists based on your answers.
+
+
