@@ -97,6 +97,25 @@ How Kybermittari can be really usefull
 
 •	Free and standardized: Because Traficom provides it for free and maps it to international frameworks (NIST CSF and C2M2), even small companies without massive consulting budgets get a structured, credible roadmap.
 
+## c) Competition
+
+1. ISO/IEC 27001 (Information Security Management System - ISMS)
+
+•	What it is: The global gold-standard framework and certifiable standard for managing information security.
+
+•	Benefits over Kybermittari: You can get officially audited and certified by an accredited third party, which is sometimes often legally or contractually required when winning big international B2B deals. It also has massive global recognition outside Finland.
+
+•	Downsides compared to Kybermittari: It is expensive (buying the standard, hiring auditors, paying for certification) and very heavy on documentation. Unlike Kybermittari, it is binary (you either comply/pass the audit or you don't), whereas Kybermittari gives you a gradual 0–3 maturity roadmap and free Finnish peer benchmarking. 
+
+2. Katakri (Information Security Auditing Tool for Authorities)
+
+•	What it is: A Finnish national security auditing criteria framework maintained by the National Security Authority (Ministry for Foreign Affairs) used primarily when companies handle classified government information or work with defense/security authorities.
+
+•	Benefits over Kybermittari: It is specifically tailored to strict Finnish national security laws and physical/personnel security requirements for handling classified material (Suojaustasot IV–I), making it much more rigorous for government contractors.
+
+•	Downsides compared to Kybermittari: Katakri is an auditing checklist, not a continuous capability maturity model. It tells you the strict minimum security controls required to pass an authority inspection, whereas Kybermittari is designed to help regular businesses and critical infrastructure organizations gradually improve their operational maturity at their own pace without the pressure of a pass/fail government audit.
+
+
 
 
 
