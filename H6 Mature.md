@@ -36,5 +36,44 @@ It displays a bar chart of all 11 domains (scored 0–3) alongside a breakdown o
 
 •	It also includes an investment tab to track past and planned security spending, plus seven automated report tabs (R1–R7) that build charts and action lists based on your answers.
 
+## a) Make-belief analysis
+
+Scenario: NordicFreight Oy is a mid-sized Finnish logistics company. Its management has decided to assess the warehouse and dispatch operations with Kybermittari. The group is going through the ACCESS (Identity and Access Management) domain, Objective 1: Establish and Maintain Identities, practices 1c, 1d and 1h. The assessment is run as a workshop.
+Participants:
+
+Mikko – assessment facilitator and IT security specialist
+
+Laura – HR manager (outside cybersecurity)
+
+Antti – warehouse operations manager (outside cybersecurity)
+
+Mikko (facilitator): "Let's start with ACCESS-1c, level 1: identities are deprovisioned, at least in an ad hoc manner, when no longer required. What happens to accounts when someone leaves?"
+
+Laura (HR): "For office staff, I email IT on their last day and you close the accounts. That works fine."
+
+Antti (warehouse): "Not for our seasonal and agency people. Their contracts often end on a Friday, but the paperwork reaches HR on Tuesday. Their tablet logins stay active for weeks. Sometimes they just hand their badge and PIN to the next temp."
+
+Mikko: "Right. So it works for permanent staff but fails for a whole group of users. The guide says that if it's flawed in practice we pick 1 or 2, even if we already have a plan. It's not unimplemented, so I'll mark it 2 - Partially implemented. That also means Objective 1 stays at MIL 0 until we fix this, because level 1 needs all its practices implemented."
+
+Laura: "Then I can fix my side. If the agencies send me contract end dates earlier, I can forward them to IT the same day."
+
+Mikko: "Good, I'll write that down as a development item and put you as the owner. Next is ACCESS-1d, level 2: password strength and reuse restrictions are defined and enforced. On Microsoft 365 and the ERP we enforce 12-character passwords and block old ones."
+
+Antti: "True for the ERP. But the old barcode scanners on the loading dock still use a shared 4-digit passcode, because the Windows CE software can't take anything longer."
+
+Mikko: "Good catch. The main systems follow the rule and only that one legacy exception doesn't, so I'll go with 3 - Mostly implemented and add a comment about the dock scanners."
+
+Mikko: "Last one for now is ACCESS-1h, level 2: stronger credentials or multifactor authentication for higher-risk access, such as admin accounts, shared accounts and remote access. Everyone who works remotely uses Microsoft Authenticator for VPN and email, and all IT admin accounts have MFA too."
+
+Laura: "Yes, even I had to set it up last month. So that's a 4, right?"
+
+Antti: "Hang on. The list says shared accounts as well. The dock scanner passcode is shared by everyone on the shift, and it has no MFA or anything stronger."
+
+Mikko: "You're right, I missed that. The remote and admin side is solid, but the shared scanner login is exactly the kind of higher-risk access this practice is about. I'll change it to 3 - Mostly implemented. It's the same root cause as 1d, so replacing the scanners fixes both."
+
+Decision: Laura will get contract end dates from the agencies to IT on the same day. Antti will request a budget from management to replace the dock scanners. Mikko will update the spreadsheet and plan a re-assessment once those two actions are done.
+
+
+
 
 
