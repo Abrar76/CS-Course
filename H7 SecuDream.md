@@ -169,22 +169,36 @@ SecuDream takes a student from basic IT knowledge to intermediate defensive secu
 
 # 10. References
 
-All links were checked on 8 December 2026.
+All links were checked on 7 December 2026.
 
 •	ENISA Threat Landscape 2025 – https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025
+
 •	Microsoft Digital Defense Report 2025 – https://www.microsoft.com/security/security-insider/threat-landscape/microsoft-digital-defense-report-2025
+
 •	ISC2 2025 Cybersecurity Workforce Study – https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study
+
 •	NIST Cybersecurity Framework 2.0 – https://www.nist.gov/cyberframework
+
 •	NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations – https://csrc.nist.gov/pubs/sp/800/61/r3/final
+
 •	MITRE ATT&CK – https://attack.mitre.org/
+
 •	OverTheWire Bandit – https://overthewire.org/wargames/bandit/
+
 •	KC7 Cyber Detective Game – https://kc7cyber.com/
+
 •	CyberDefenders Blue Team Labs – https://cyberdefenders.org/blue-team-labs/
+
 •	LetsDefend moving to Hack The Box – https://www.hackthebox.com/letsdefend-to-hackthebox
+
 •	Wireshark – https://www.wireshark.org/
+
 •	Autopsy – https://autopsy.com/
+
 •	Microsoft Sentinel documentation – https://learn.microsoft.com/azure/sentinel/overview
+
 •	Volatility Foundation – https://volatilityfoundation.org/
+
 
 
 
