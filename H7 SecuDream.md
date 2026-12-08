@@ -13,3 +13,17 @@ The course is for beginners. My main belief is that you can’t defend a system 
 | Balance | About 30% theory and 70% hands-on |
 | Methods | Short lectures, labs, individual assignments, group projects, simulations and guest lectures |
 
+# 2. Goals
+After the course, the student:
+
+1.	understands how a normal IT environment works (networking, Windows, Linux, cloud) and can read and write small scripts in Python, Bash or PowerShell.
+2.	can recognize common threats such as phishing, malware, ransomware and credential theft, and can spot suspicious activity in logs and alerts.
+3.	can do a basic forensic investigation: collect and preserve evidence, analyze logs, disk images and memory dumps, and keep a chain of custody.
+4.	knows the steps of incident response and can take part in an exercise and write an incident timeline and report.
+5.	can use common defensive tools (SIEM, Wireshark, Autopsy, Volatility) and suggest improvements to an organization’s security.
+
+The goal is not to make anyone an expert in four months. It is to give a solid base so the student can continue towards a junior Blue Team, SOC analyst or digital forensics path.
+
+# 3. Outline and agenda
+The course has four phases and every month builds on the previous one.
+
