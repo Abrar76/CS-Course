@@ -36,5 +36,16 @@ The course has four phases and every month builds on the previous one.
 | 3	| Linux	| Terminal, file systems, users and permissions, processes, Linux logs |
 | 4	| Windows |	Windows basics, users and groups, services, Event Viewer and Windows logs |
 
+## Month 2: Cloud, scripting and threats
+
+| Weeks | Theme | Topics|
+| --- | --- | --- |
+| 5	| Cloud computing	| Cloud concepts, Microsoft Azure basics, virtual machines, storage, identity and access management |
+| 6	| Scripting for defenders |	Python, Bash and PowerShell basics, reading and filtering log files, simple automation |
+| 7	| Threats and attack techniques |	Phishing, malware, ransomware, social engineering, credential theft, vulnerabilities |
+| 8	| Threat landscape and midpoint investigation |	Who attacks and why (criminals, hacktivists, state-linked groups), real cases, a small midpoint investigation |
+
+## Month 3: Defensive security and monitoring
+
 
 
