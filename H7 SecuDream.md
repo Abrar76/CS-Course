@@ -67,4 +67,46 @@ The course has four phases and every month builds on the previous one.
 
 Most of the course is practical. I would mix hands-on labs, individual investigations, group work and a few role-play exercises. Here are examples for each month.
 
+## Month 1
+•	Install a Linux virtual machine and explore it.
+•	Play the first levels of OverTheWire Bandit (required).
+•	Capture and read some traffic in Wireshark.
+•	Look through Windows Event Viewer to see what normal activity looks like.
+## Month 2
+•	Explore Microsoft Azure and its identity and access settings.
+•	Write a small Python script that reads a log file and filters lines.
+•	Check a simulated phishing email and list what makes it suspicious.
+•	Do a short midpoint investigation of a small simulated incident, using what was learned so far.
+## Month 3
+•	Go through sample logs and find unusual logins.
+•	Investigate simulated alerts in Microsoft Sentinel and write simple KQL queries.
+•	Complete beginner investigations in KC7.
+•	Do a first set of easy Blue Team challenges on CyberDefenders.
+## Month 4
+•	Investigate a prepared disk image with Autopsy.
+•	Rebuild suspicious activity from Windows event logs.
+•	Explore a prepared memory image with Volatility.
+•	Build an incident timeline from the evidence.
+•	In groups, investigate a simulated ransomware incident and write a forensic report and an incident response report.
+
+## Platforms and tools
+
+| Platform | How I would use it |
+| --- | --- |
+| OverTheWire Bandit |	A free Linux command-line wargame that is made for absolute beginners. Used in week 3 to practice terminal commands, permissions and SSH. |
+| KC7	| Free, self-paced cyber detective game where you investigate with logs and KQL. It has beginner modules such as “How to play KC7”, Decoding101 and KQL101. Used from week 7 to week 12 and as homework. |
+| Microsoft Sentinel and Microsoft Learn | Cloud SIEM for the monitoring month. Microsoft is moving Sentinel from the Azure portal to the Microsoft Defender portal (the Azure portal version is planned to be retired on 31 March 2027), so the labs would be done in the Defender portal. |
+| CyberDefenders | Blue team challenges based on realistic cases. There are free labs and paid ones, so I would only use the free labs. Easy ones in month 3, harder ones in month 4. |
+| LetsDefend | Simulated SOC where you handle alerts. It was bought by Hack The Box and its content is moving there (new content only on Hack The Box from 15 October 2026). The free plan still exists, so I would use it for weeks 9 and 10. |
+| Wireshark | Free network protocol analyzer. Used in week 2 and again in week 10 for network monitoring. |
+| Autopsy |	Free open source forensic platform for disk images (files, metadata, deleted files). Used in weeks 13 and 14. |
+| Volatility |	Free memory forensics framework. I would use Volatility 3 in week 14 as a short introduction. |
+
+## Lab safety:
+everything with suspicious files, malware samples, traffic or evidence is done in isolated virtual machines or prepared training environments. Students never investigate real systems without permission.
+
+
+
+
+
 
