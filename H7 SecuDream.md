@@ -27,3 +27,14 @@ The goal is not to make anyone an expert in four months. It is to give a solid b
 # 3. Outline and agenda
 The course has four phases and every month builds on the previous one.
 
+## Month 1: IT foundations
+
+| Weeks | Theme | Topics|
+| --- | --- | --- |
+| 1 | Intro to IT and cyber security | Hardware, software, operating systems, CIA triad, what Blue Team means |
+| 2 | Networking basics |	IP, DNS, DHCP, TCP/UDP, ports, HTTP/HTTPS, firewalls, VPN |
+| 3	| Linux	| Terminal, file systems, users and permissions, processes, Linux logs |
+| 4	| Windows |	Windows basics, users and groups, services, Event Viewer and Windows logs |
+
+
+
