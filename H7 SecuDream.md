@@ -47,5 +47,24 @@ The course has four phases and every month builds on the previous one.
 
 ## Month 3: Defensive security and monitoring
 
+| Weeks | Theme | Topics|
+| --- | --- | --- |
+| 9 | Security monitoring and SIEM |	SOC work, logs and alerts, SIEM, Microsoft Sentinel, Kusto Query Language (KQL) |
+| 10 | Network and endpoint detection |	Suspicious traffic, Windows security logs, Sysmon, EDR |
+| 11 | Threat intelligence |	MITRE ATT&CK, indicators of compromise (IOCs), log correlation |
+| 12 | Threat hunting and detection practice |	Threat hunting basics, putting it together with longer investigations |
+
+## Month 4: Digital forensics and incident response
+
+| Weeks | Theme | Topics|
+| --- | --- | --- |
+| 13 | Intro to digital forensics |	Digital evidence, forensic imaging, file systems, metadata, evidence preservation, chain of custody |
+| 14 | Windows and Linux forensics |	Event logs, registry artifacts, Linux logs, browser artifacts, disk and memory forensics |
+| 15 | Incident response and recovery |	Detection, containment, eradication, recovery, documentation, lessons learned |
+| 16 | Final incident simulation |	A full simulated incident: detection, investigation, forensics, response and reporting |
+
+# 4. Exercises
+
+Most of the course is practical. I would mix hands-on labs, individual investigations, group work and a few role-play exercises. Here are examples for each month.
 
 
