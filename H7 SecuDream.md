@@ -124,10 +124,15 @@ Each team hands in a timeline, a forensic report, an incident response plan and 
 # 6. Visiting lecturers, excursions and special events
 
 •	SOC visit: students visit a real Security Operations Centre and see how analysts monitor and handle alerts.
+
 •	Digital forensics guest lecture: a forensic investigator explains how evidence is collected and shows a demo with a prepared disk image.
+
 •	Tabletop incident response exercise: teams get a fictional ransomware case, decide what to do and explain their choices.
+
 •	Blue Team capture the flag: a team competition where students answer questions by investigating logs and evidence.
+
 •	Industry panel: SOC analysts, incident responders, forensic investigators, cloud security engineers and architects talk about their work and career paths.
+
 •	Cyber security escape room: puzzles about phishing, suspicious files and logs, for teamwork and creative thinking.
 
 # 7. Assessment
