@@ -105,6 +105,38 @@ Most of the course is practical. I would mix hands-on labs, individual investiga
 ## Lab safety:
 everything with suspicious files, malware samples, traffic or evidence is done in isolated virtual machines or prepared training environments. Students never investigate real systems without permission.
 
+## Final project: the ultimate cyber incident investigation
+The final project runs in weeks 15 and 16. I would create a fictional company with a security incident: suspicious employee activity, a possible phishing mail, unusual account access and strange files on a computer. The class is split into teams:
+
+•	SOC team: watches alerts and finds suspicious activity.
+•	Network team: looks at traffic and suspicious connections.
+•	Forensics team: examines the evidence and rebuilds what happened.
+•	Incident response team: plans containment, eradication and recovery.
+•	Reporting team: documents the findings and communicates the incident.
+Each team hands in a timeline, a forensic report, an incident response plan and recommendations, and the class gives a group presentation.
+
+# 5. Frameworks and models I like
+
+•	CIA triad: confidentiality, integrity and availability. Introduced in week 1 and used all course long.
+•	NIST Cybersecurity Framework 2.0: six functions: Govern, Identify, Protect, Detect, Respond and Recover. It shows how an organization organizes its security work.
+•	NIST SP 800-61 Rev. 3: the current NIST guide for incident response, published in April 2025. It replaced the older Rev. 2 and ties incident response to the CSF 2.0 functions. Govern, Identify and Protect are the preparation, and Detect, Respond and Recover are the incident response itself.
+
+# 6. Visiting lecturers, excursions and special events
+
+•	SOC visit: students visit a real Security Operations Centre and see how analysts monitor and handle alerts.
+•	Digital forensics guest lecture: a forensic investigator explains how evidence is collected and shows a demo with a prepared disk image.
+•	Tabletop incident response exercise: teams get a fictional ransomware case, decide what to do and explain their choices.
+•	Blue Team capture the flag: a team competition where students answer questions by investigating logs and evidence.
+•	Industry panel: SOC analysts, incident responders, forensic investigators, cloud security engineers and architects talk about their work and career paths.
+•	Cyber security escape room: puzzles about phishing, suspicious files and logs, for teamwork and creative thinking.
+
+# 7. Assessment
+
+I would use practical assessment instead of a traditional exam, because the aim is real skills.
+
+
+
+
 
 
 
