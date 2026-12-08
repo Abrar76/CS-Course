@@ -13,6 +13,3 @@ The course is for beginners. My main belief is that you can’t defend a system 
 | Balance | About 30% theory and 70% hands-on |
 | Methods | Short lectures, labs, individual assignments, group projects, simulations and guest lectures |
 
-
-
-
