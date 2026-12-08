@@ -139,6 +139,55 @@ Each team hands in a timeline, a forensic report, an incident response plan and 
 
 I would use practical assessment instead of a traditional exam, because the aim is real skills.
 
+| Assessment | Weight |
+| --- | --- |
+| Weekly hands-on labs | 25% |
+| Individual investigation assignments |	20% |
+| Group incident response simulation | 20% |
+| Digital forensic investigation report |	15% |
+| Final cyber incident project and presentation | 20% |
+| Total | 100% |
+
+# 8. Rationale
+
+The main reason I chose this field is that the world is in the middle of what I would call a global cyber war. Governments, criminal groups and hacktivists attack each other and ordinary organizations every day, and the lines between them are getting blurry. This is not just my opinion, the numbers show it:
+
+•	The EU’s cyber security agency ENISA looked at 4,875 incidents between July 2024 and June 2025. Public administration was the most targeted sector (38.2%), hit by hacktivists and state-linked espionage groups. ENISA also says that crime, hacktivist and state-linked activity now use similar tools and methods, so it is harder to tell who is behind an attack.
+
+•	Microsoft’s Digital Defense Report 2025 found that over half of the attacks with a known motive were about extortion or ransomware, while nation-state groups keep expanding their operations. It mentions Russian state-linked actors targeting small businesses in countries that support Ukraine. It also says AI is making phishing and influence operations stronger.
+
+•	It is close to home as well: the 2021 breach of the Finnish Parliament was later linked to the APT31 group, and ENISA lists it as a notable incident.
+
+At the same time there are not enough people with the right skills to defend against all this. The ISC2 2025 workforce study asked 16,029 cyber security professionals, and 88% had experienced at least one significant security problem because of a skills shortage. The study also says that missing skills are now a bigger problem than missing headcount alone. So practical defensive training, especially for beginners who can grow into junior SOC analysts, is more important than ever. This is why my course is hands-on and focused on the Blue Team.
+
+# 9. Conclusion
+
+SecuDream takes a student from basic IT knowledge to intermediate defensive security in four months. The first month builds the IT foundation, the second adds cloud, scripting and an understanding of the threats, the third teaches monitoring and detection, and the fourth teaches forensics and incident response. The most important thing is the practical approach: students don’t only learn what cyber security is, they experience how defenders investigate and respond, which is exactly what is needed now.
+
+
+### My motto for the course: understand the system, recognize the threat, find the evidence, defend the organization.
+
+# 10. References
+
+All links were checked on 8 December 2026.
+
+•	ENISA Threat Landscape 2025 – https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025
+•	Microsoft Digital Defense Report 2025 – https://www.microsoft.com/security/security-insider/threat-landscape/microsoft-digital-defense-report-2025
+•	ISC2 2025 Cybersecurity Workforce Study – https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study
+•	NIST Cybersecurity Framework 2.0 – https://www.nist.gov/cyberframework
+•	NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations – https://csrc.nist.gov/pubs/sp/800/61/r3/final
+•	MITRE ATT&CK – https://attack.mitre.org/
+•	OverTheWire Bandit – https://overthewire.org/wargames/bandit/
+•	KC7 Cyber Detective Game – https://kc7cyber.com/
+•	CyberDefenders Blue Team Labs – https://cyberdefenders.org/blue-team-labs/
+•	LetsDefend moving to Hack The Box – https://www.hackthebox.com/letsdefend-to-hackthebox
+•	Wireshark – https://www.wireshark.org/
+•	Autopsy – https://autopsy.com/
+•	Microsoft Sentinel documentation – https://learn.microsoft.com/azure/sentinel/overview
+•	Volatility Foundation – https://volatilityfoundation.org/
+
+
+
 
 
 
